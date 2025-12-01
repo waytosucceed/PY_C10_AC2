@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python-Activities</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Activity
+        👉🏽<a href="https://colab.research.google.com/drive/1OQKjjgDHydtv_XZCEpGYxRh16Wm7-ehT?usp=sharing" target="_blank" class="button">Open Template</a>
+    </p>
+    <main style="width: 80%;">
+        <section id="activity3">
+            <h2>Activity 1</h2>
+            <p>Write a program to print the first 5 natural numbers using a while loop.
+</p>
+
+            <button class="show-answer-btn" id="show-answer-btn3">Show Code</button>
+            <img src="./images/Image_7.png" style="max-width: 400px;" class="answer-img" id="answer-img3" alt="Prime Number Check example" style="max-width: 600px;">
+        </section>
+        <section id="activity1">
+            <h2>Activity 2</h2>
+            <p>Write a program to print the following pattern: <br> <br>
+                <img src="./images/half-pyramid.png" alt="" width="20%">
+            </p>
+            <button class="show-answer-btn" id="show-answer-btn1">Show Code</button>
+            <img src="./images/Image_8.png" class="answer-img" id="answer-img1" alt="Sum of Digits example" style="max-width: 600px;">
+        </section>
+    
+        <section id="activity2">
+            <h2>Activity 3</h2>
+            <p>Write a program that repeatedly asks the user to enter a number.
+<br>Use a while True loop to keep the program running until the user decides to stop.
+
+<br><u><i>Inside the loop:</i></u>
+</p>
+<ul>
+    <li>Take an integer input from the user.</li>
+    <li>If the user enters a negative number, print “Goodbye!” and use break to exit the loop.</li>
+    <li>If the user enters 0, use continue to skip the rest of the loop and ask for input again.</li>
+    <li>For any positive number, simply print the number.</li>
+</ul>
+            <button class="show-answer-btn" id="show-answer-btn2">Show Code</button>
+            <img src="./images/Image_9.png" style="max-width: 400px;" class="answer-img" id="answer-img2" alt="Prime Number Check example" style="max-width: 600px;">
+        </section>
+    </main>
+    
+
+    <button class="challenge-btn" onclick="window.location.href='challenges.html'">Challenges</button>
+
+    <script>
+        document.getElementById('show-answer-btn1').addEventListener('click', function() {
+            var img = document.getElementById('answer-img1');
+            if (img.style.display === 'none' || img.style.display === '') {
+                img.style.display = 'block';
+                this.textContent = 'Hide Answer';
+            } else {
+                img.style.display = 'none';
+                this.textContent = 'Show Answer';
+            }
+        });
+
+        document.getElementById('show-answer-btn2').addEventListener('click', function() {
+            var img = document.getElementById('answer-img2');
+            if (img.style.display === 'none' || img.style.display === '') {
+                img.style.display = 'block';
+                this.textContent = 'Hide Answer';
+            } else {
+                img.style.display = 'none';
+                this.textContent = 'Show Answer';
+            }
+        });
+
+        document.getElementById('show-answer-btn3').addEventListener('click', function() {
+            var img = document.getElementById('answer-img3');
+            if (img.style.display === 'none' || img.style.display === '') {
+                img.style.display = 'block';
+                this.textContent = 'Hide Answer';
+            } else {
+                img.style.display = 'none';
+                this.textContent = 'Show Answer';
+            }
+        });
+    </script>
+
+</body>
+</html>
